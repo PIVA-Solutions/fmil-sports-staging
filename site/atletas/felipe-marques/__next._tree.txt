@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/3zhibwo2dms1v.css","style"]
-:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/26cfda139e115385-s.p.2oeto2j5aaelm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/2da4f60ed3b00b11-s.p.0xxdg0o7uh536.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/0fa-1cyeh16cc.css","style"]
+:HL["/_next/static/media/35584335716e3d0e-s.p.04xkw7s3h6k4s.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/651df538cfcab999-s.p.3dhbch4o6h0a_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/img/logo-fmil.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"felipe-marques","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"atletas","h":131168,"c":"$Q2"}]]
-0:{"b":"ICZ6R9ayES3HA93AuFXKj","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"NLkYAY5ISG-wlVMfL2RvK","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
